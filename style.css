@@ -1,0 +1,39 @@
+@import url('https://fonts.cdnfonts.com/css/cmu-serif');
+
+html {
+	background-color: #1e1e1e;
+	color: #ececec;
+	font-family: 'CMU Serif', serif;
+	/*padding: 10px 50px;*/
+}
+
+body {
+	margin: 0;
+}
+
+.content{
+	padding: 10px 50px;
+}
+
+.menu {
+	color: #1e1e1e;
+	display: flex;
+	background-color: #ececec;
+	width: 100%;
+	margin: 0px;
+}
+
+.button {
+	display: flex;
+	align-items: center;      /* centers text vertically */
+	justify-content: center;  /* centers text horizontally */
+	width: 10%;
+	text-align: center;
+	color: #1e1e1e;
+	text-decoration: none;
+	padding: 11px;
+}
+
+.button:hover {
+	background-color: red;
+}
